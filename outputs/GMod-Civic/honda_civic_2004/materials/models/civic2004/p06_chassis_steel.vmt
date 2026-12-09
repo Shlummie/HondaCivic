@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p06_chassis_steel"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "8.33"
+    "$phongboost" "0.553"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.192 0.192 0.192]"
+    "$envmapfresnel" "1"
+}

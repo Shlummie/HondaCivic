@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p07_chrome"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "48.00"
+    "$phongboost" "0.778"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.290 0.290 0.290]"
+    "$envmapfresnel" "1"
+}

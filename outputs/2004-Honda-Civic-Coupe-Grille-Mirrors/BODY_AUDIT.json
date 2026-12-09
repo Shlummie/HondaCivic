@@ -1,0 +1,73 @@
+{
+  "body_object": "Continuous exterior body shell",
+  "topology": {
+    "connected_components": [
+      {
+        "vertices": 74832,
+        "faces": 124220
+      }
+    ],
+    "boundary_edges_total": 3603,
+    "nonmanifold_edges_excluding_openings": 0,
+    "unexpected_upper_body_boundary_edges": 0,
+    "unwelded_lower_stitch_edges": 0,
+    "unexpected_boundary_samples": [],
+    "nonmanifold_samples": [],
+    "nonmanifold_ranges": {
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ]
+    },
+    "unwelded_rear_transition_edges": 0,
+    "rear_transition_boundary_samples": []
+  },
+  "body_clearance_pairs": 16,
+  "body_intersections": [],
+  "c_pillar_surface_rays": 756,
+  "multiple_body_layers_above_825mm": [],
+  "multiple_layer_count": 0,
+  "maximum_c_pillar_side_to_side_difference_m": 0.0010998249053955078,
+  "empty_meshes": [],
+  "non_finite_meshes": [],
+  "scope": "Connected exterior sheet, shared upper-body and rear-quarter borders, designed window and lamp openings, glazing/light/mirror clearances, and sampled former overlap regions. Internal lower-body boundaries remain open. Front fascia boundary conformity around the grille and lamps; driver and passenger mirror orientation.",
+  "rear_transition_side_rays": 1550,
+  "rear_transition_multiple_layer_count": 0,
+  "rear_transition_multiple_layer_samples": [],
+  "front_body": {
+    "unexpected_boundary_edges": 0,
+    "unexpected_edges": [],
+    "grille_honeycomb_openings": 203,
+    "grille_surround_follows_body_aperture": true
+  },
+  "mirror_adjustments": [
+    {
+      "side": "driver",
+      "head_yaw_change_degrees": 34.0,
+      "rear_face_normal": [
+        0.9445561170578003,
+        0.3232174515724182,
+        -0.05782880261540413
+      ],
+      "normal_points_inward": true
+    },
+    {
+      "side": "passenger",
+      "head_yaw_change_degrees": -40.0,
+      "rear_face_normal": [
+        0.9055962562561035,
+        -0.42017996311187744,
+        -0.05782880261540413
+      ],
+      "normal_points_inward": true
+    }
+  ]
+}

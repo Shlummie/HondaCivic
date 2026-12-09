@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p30_plate_white"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "10.50"
+    "$phongboost" "0.305"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

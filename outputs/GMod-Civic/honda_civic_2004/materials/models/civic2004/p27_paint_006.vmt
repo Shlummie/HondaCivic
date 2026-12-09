@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p27_paint_006"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "34.22"
+    "$phongboost" "0.342"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

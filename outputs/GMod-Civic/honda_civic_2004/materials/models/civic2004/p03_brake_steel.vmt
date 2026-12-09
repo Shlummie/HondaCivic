@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p03_brake_steel"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "8.33"
+    "$phongboost" "0.718"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.264 0.264 0.264]"
+    "$envmapfresnel" "1"
+}

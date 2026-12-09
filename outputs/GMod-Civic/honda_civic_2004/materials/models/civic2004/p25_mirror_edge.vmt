@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p25_mirror_edge"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "180.00"
+    "$phongboost" "0.607"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.216 0.216 0.216]"
+    "$envmapfresnel" "1"
+}

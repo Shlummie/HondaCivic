@@ -1,0 +1,2 @@
+import bpy
+result={'file':bpy.data.filepath,'scene':bpy.context.scene.name if bpy.context.scene else None,'window':str(bpy.context.window),'screens':[s.name for s in bpy.data.screens],'workspaces':[s.name for s in bpy.data.workspaces],'windows':[{'scene':w.scene.name,'screen':w.screen.name} for wm in bpy.data.window_managers for w in wm.windows],'scenes':[{'name':s.name,'objects':len(s.objects)} for s in bpy.data.scenes],'objects':len(bpy.data.objects)}

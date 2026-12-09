@@ -1,0 +1,197 @@
+{
+	"status": "loaded",
+	"materials": [
+		{
+			"path": "models/civic2004/p03_brake_steel",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p00_alloy",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p32_rubber",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p01_alloy_recess_002",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p38_tread_grooves",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p07_chrome",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p06_chassis_steel",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p08_exhaust_stainless",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p21_heat_shield_aluminium",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p09_fastener_zinc",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p39_underbody_e_coat",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p02_black_trim_003",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p05_cast_aluminium",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p10_fuel_tank_coated_steel",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p04_cabin_charcoal",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p30_plate_white",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p34_seat_piping",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p20_headliner",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p33_seat_fabric",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p28_panel_gaps",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p11_grille_matte",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p27_paint_006",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p29_plate_ink",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p18_headlamp_rib_silver",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p17_headlamp_reflector_aluminum",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p15_headlamp_bulb_shield",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p19_headlamp_stamped_silver",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p24_mirror_bezel",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p25_mirror_edge",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p26_mirror_silver",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p13_grille_satin_perimeter",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p12_grille_molded_graphite",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p37_tail_reflector_red",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p31_reverse_clear",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p16_headlamp_clear_polycarbonate",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p35_tail_lens_ruby",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p22_lamp_glass",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p36_tail_optical_red",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p14_headlamp_amber_prism",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p23_lens_white",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/body_paint",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/p40_window_glass_002",
+			"error": false
+		},
+		{
+			"path": "models/civic2004/body_paint_lod",
+			"error": false
+		}
+	],
+	"lods": [
+		{
+			"pass": true,
+			"body": 25999,
+			"lod": 0,
+			"total": 99950
+		},
+		{
+			"pass": true,
+			"body": 10999,
+			"lod": 1,
+			"total": 48344
+		},
+		{
+			"pass": true,
+			"body": 5499,
+			"lod": 2,
+			"total": 26751
+		}
+	]
+}

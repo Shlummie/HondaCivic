@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/body_color"
+    "$bumpmap" "models/civic2004/body_normal"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "65"
+    "$phongboost" "0.8"
+    "$phongfresnelranges" "[0.2 0.6 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.12 0.12 0.12]"
+    "$envmapfresnel" "1"
+}

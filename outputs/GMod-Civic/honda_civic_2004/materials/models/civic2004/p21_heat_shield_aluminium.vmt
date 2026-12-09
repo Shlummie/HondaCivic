@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p21_heat_shield_aluminium"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "12.61"
+    "$phongboost" "0.668"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.242 0.242 0.242]"
+    "$envmapfresnel" "1"
+}

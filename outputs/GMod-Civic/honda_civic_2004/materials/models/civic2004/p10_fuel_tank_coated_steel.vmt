@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p10_fuel_tank_coated_steel"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "5.00"
+    "$phongboost" "0.470"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

@@ -1,0 +1,256 @@
+{
+  "source": {
+    "file": "2004_Honda_Civic_Coupe_Grille_Mirrors.blend",
+    "triangles": 1410095,
+    "mesh_objects": 619,
+    "glb_bytes": 31638740,
+    "bytes": 8730802,
+    "last_modified_utc": "2026-09-23T02:06:55.660989+00:00",
+    "sha256": "7b1e770d86e8163ac69d5327ecfaa03aee930207ad6a421fbe7415726f0dc7f1"
+  },
+  "optimized": {
+    "levels": [
+      {
+        "level": 0,
+        "file": "2004_Honda_Civic_Coupe_LOD0.glb",
+        "triangles": 99914,
+        "vertices": 62843,
+        "mesh_objects": 11,
+        "objects_including_root_and_wheel_pivots": 16,
+        "bytes": 4904504,
+        "bounds_min": [
+          -2.2504823207855225,
+          -0.9595962762832642,
+          0.0009000003337860107
+        ],
+        "bounds_max": [
+          2.2275378704071045,
+          0.950008749961853,
+          1.400225281715393
+        ],
+        "body_dimensions_m": [
+          4.478020191192627,
+          1.9096050262451172,
+          1.399325281381607
+        ]
+      },
+      {
+        "level": 1,
+        "file": "2004_Honda_Civic_Coupe_LOD1.glb",
+        "triangles": 48308,
+        "vertices": 32479,
+        "mesh_objects": 11,
+        "objects_including_root_and_wheel_pivots": 16,
+        "bytes": 1993964,
+        "bounds_min": [
+          -2.2503535747528076,
+          -0.9595533609390259,
+          0.0009000003337860107
+        ],
+        "bounds_max": [
+          2.2272486686706543,
+          0.9500155448913574,
+          1.400116205215454
+        ],
+        "body_dimensions_m": [
+          4.477602243423462,
+          1.9095689058303833,
+          1.399216204881668
+        ]
+      },
+      {
+        "level": 2,
+        "file": "2004_Honda_Civic_Coupe_LOD2.glb",
+        "triangles": 26715,
+        "vertices": 18486,
+        "mesh_objects": 11,
+        "objects_including_root_and_wheel_pivots": 16,
+        "bytes": 1133260,
+        "bounds_min": [
+          -2.248460054397583,
+          -0.9590680599212646,
+          0.0009000003337860107
+        ],
+        "bounds_max": [
+          2.2264082431793213,
+          0.9496023654937744,
+          1.3984280824661255
+        ],
+        "body_dimensions_m": [
+          4.474868297576904,
+          1.908670425415039,
+          1.3975280821323395
+        ]
+      }
+    ],
+    "LOD0_triangle_reduction_percent": 92.91437810927633,
+    "LOD0_mesh_reduction_percent": 98.22294022617125,
+    "materials": 3,
+    "material_primitives_per_LOD": 11,
+    "normal_bake_resolution": [
+      2048,
+      2048
+    ],
+    "palette_texture_resolution": [
+      512,
+      512
+    ],
+    "LOD0_glb_size_reduction_percent": 84.49842187141459
+  },
+  "body_validation": {
+    "triangles": 99396,
+    "mesh_parts": 539,
+    "body": {
+      "components": [
+        14765
+      ],
+      "boundary_edges": 3603,
+      "nonmanifold_edges": 0,
+      "sampled_high_to_low_distance_m": {
+        "samples": 14967,
+        "mean": 2.9630888580935455e-05,
+        "p95": 0.00010032859572675079,
+        "maximum": 0.000453234591986984
+      }
+    },
+    "body_clearances_checked": 14,
+    "body_intersections": [],
+    "nonfinite_objects": [],
+    "empty_objects": [],
+    "scope_note": "Historical body deviation measurements from the optimization stage. See Validation/GEOMETRY_AUDIT.json for the current final geometry checks."
+  },
+  "render_validation": {
+    "status": "passed",
+    "views": [
+      "front three quarter",
+      "rear three quarter",
+      "grille detail",
+      "medium-distance LOD",
+      "far-distance LOD",
+      "driver mirror close-up",
+      "passenger mirror close-up",
+      "side-window and pillar joint",
+      "underbody",
+      "LOD0 GLB reimport front",
+      "LOD0 GLB reimport mirror close-up"
+    ]
+  },
+  "notes": [
+    "LOD0 retains exact body aperture boundary vertices. High-to-low body distances are sampled, not a guaranteed continuous Hausdorff bound.",
+    "MaterialPaletteUV stores compact PBR color and surface-property lookup coordinates; BodyNormalUV stores the body normal bake. These are not hand-authored painting UVs or a lightmap unwrap.",
+    "Microscopic lettering, rotor rings, repeated optical rings and small boot folds are omitted; primary cabin and underbody shapes remain.",
+    "Independent wheel pivots are centered at the original wheel centers. Calipers and wheel wells are static.",
+    "Use one LOD at a time. Configure distance switching and collision in the target engine.",
+    "Distance LODs retain the LOD0 window meshes to preserve thin paired glass surfaces. LOD2 also retains the LOD0 optical covers.",
+    "All three final LOD bodies were audited after batching and repair. Exact aperture boundary vertices are retained across all three LODs."
+  ],
+  "export_tangent_cleanup": [
+    {
+      "level": 0,
+      "unused_tangent_attributes_removed": 10,
+      "bytes_before": 6171320,
+      "bytes_after": 4904504
+    },
+    {
+      "level": 1,
+      "unused_tangent_attributes_removed": 11,
+      "bytes_before": 2827252,
+      "bytes_after": 1993964
+    },
+    {
+      "level": 2,
+      "unused_tangent_attributes_removed": 11,
+      "bytes_before": 1603992,
+      "bytes_after": 1133260
+    }
+  ],
+  "round_trip_import": [
+    {
+      "level": 0,
+      "status": "passed",
+      "triangles": 99914,
+      "mesh_objects": 11,
+      "objects": 16,
+      "materials": 3,
+      "embedded_images": 5,
+      "exported_vertices": 97685,
+      "maximum_bound_error_m": 0.0,
+      "wheel_pivots": 4,
+      "non_finite_coordinates": false
+    },
+    {
+      "level": 1,
+      "status": "passed",
+      "triangles": 48308,
+      "mesh_objects": 11,
+      "objects": 16,
+      "materials": 2,
+      "embedded_images": 4,
+      "exported_vertices": 51979,
+      "maximum_bound_error_m": 0.0,
+      "wheel_pivots": 4,
+      "non_finite_coordinates": false
+    },
+    {
+      "level": 2,
+      "status": "passed",
+      "triangles": 26715,
+      "mesh_objects": 11,
+      "objects": 16,
+      "materials": 2,
+      "embedded_images": 4,
+      "exported_vertices": 29319,
+      "maximum_bound_error_m": 0.0,
+      "wheel_pivots": 4,
+      "non_finite_coordinates": false
+    }
+  ],
+  "bug_audit": {
+    "status": "passed_for_documented_checks",
+    "report": "BUG_AUDIT.json",
+    "geometry_report": "Validation/GEOMETRY_AUDIT.json",
+    "levels": [
+      {
+        "level": 0,
+        "triangles": 99914,
+        "gltf_errors": 0,
+        "gltf_warnings": 0
+      },
+      {
+        "level": 1,
+        "triangles": 48308,
+        "gltf_errors": 0,
+        "gltf_warnings": 0
+      },
+      {
+        "level": 2,
+        "triangles": 26715,
+        "gltf_errors": 0,
+        "gltf_warnings": 0
+      }
+    ]
+  },
+  "final_fit_corrections": [
+    {
+      "level": 0,
+      "parcel_shelf_vertices_restored": 18,
+      "tire_spike_vertices_limited": 271
+    },
+    {
+      "level": 1,
+      "parcel_shelf_vertices_restored": 18,
+      "tire_spike_vertices_limited": 312
+    },
+    {
+      "level": 2,
+      "parcel_shelf_vertices_restored": 0,
+      "tire_spike_vertices_limited": 310
+    }
+  ],
+  "blender_file": {
+    "file": "2004_Honda_Civic_Coupe_Optimized.blend",
+    "bytes": 6629897,
+    "packed_texture_count": 5,
+    "default_scene": "Civic - Optimized LOD0"
+  }
+}

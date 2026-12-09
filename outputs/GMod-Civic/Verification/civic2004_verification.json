@@ -1,0 +1,761 @@
+{
+	"utc": "2026-09-23T16:40:02Z",
+	"brakeStartSpeed": 683.8046264648438,
+	"checks": [
+		{
+			"data": [],
+			"name": "vehicle_registered",
+			"pass": true
+		},
+		{
+			"data": [],
+			"name": "model_valid",
+			"pass": true
+		},
+		{
+			"data": {
+				"pos": "[2000 2000 -12799.9688]"
+			},
+			"name": "test_ground",
+			"pass": true
+		},
+		{
+			"data": {
+				"wheels": 4,
+				"params": {
+					"wheelsPerAxle": 2,
+					"axles": [
+						{
+							"suspension_springDampingCompression": 4,
+							"suspension_stabilizerConstant": 20,
+							"torqueFactor": 1,
+							"wheels_rotdamping": 0,
+							"offset": "[0 55.3149 11.9492]",
+							"suspension_maxBodyForce": 9,
+							"wheels_frictionScale": 0,
+							"brakeFactor": 0.6499999761581421,
+							"wheelOffset": "[28.9 0 0]",
+							"wheels_skidMaterialIndex": 58,
+							"wheels_damping": 0,
+							"suspension_springConstant": 65,
+							"wheels_springAdditionalLength": 5.496093273162842,
+							"wheels_mass": 24,
+							"wheels_radius": 12.050000190734863,
+							"wheels_inertia": 0,
+							"wheels_brakeMaterialIndex": 59,
+							"wheels_materialIndex": 57,
+							"raytraceCenterOffset": "[0 0 0]",
+							"suspension_springDamping": 1,
+							"raytraceOffset": "[0 0 0]"
+						},
+						{
+							"suspension_springDampingCompression": 4,
+							"suspension_stabilizerConstant": 20,
+							"torqueFactor": 0,
+							"wheels_rotdamping": 0,
+							"offset": "[0 -47.785 11.9492]",
+							"suspension_maxBodyForce": 9,
+							"wheels_frictionScale": 0,
+							"brakeFactor": 0.3499999940395355,
+							"wheelOffset": "[28.9 0 0]",
+							"wheels_skidMaterialIndex": 58,
+							"wheels_damping": 0,
+							"suspension_springConstant": 65,
+							"wheels_springAdditionalLength": 5.496093273162842,
+							"wheels_mass": 24,
+							"wheels_radius": 12.050000190734863,
+							"wheels_inertia": 0,
+							"wheels_brakeMaterialIndex": 59,
+							"wheels_materialIndex": 57,
+							"raytraceCenterOffset": "[0 0 0]",
+							"suspension_springDamping": 1,
+							"raytraceOffset": "[0 0 0]"
+						}
+					],
+					"steering": {
+						"brakeSteeringRateFactor": 6,
+						"isSkidAllowed": true,
+						"steeringRateFast": 1.600000023841858,
+						"degreesFast": 10,
+						"turnThrottleReduceSlow": 0.009999999776482582,
+						"dustCloud": true,
+						"steeringRateSlow": 3.5,
+						"turnThrottleReduceFast": 2,
+						"powerSlideAccel": 0,
+						"steeringRestRateSlow": 4,
+						"boostSteeringRateFactor": 1.7000000476837158,
+						"speedFast": 65,
+						"throttleSteeringRestRateFactor": 2,
+						"steeringRestRateFast": 2,
+						"speedSlow": 20,
+						"degreesSlow": 32,
+						"degreesBoost": 10,
+						"steeringExponent": 1.399999976158142,
+						"boostSteeringRestRateFactor": 1.7000000476837158
+					},
+					"body": {
+						"massCenterOverride": "[0 0 13]",
+						"tiltForceHeight": 0,
+						"maxAngularVelocity": 720,
+						"tiltForce": 0,
+						"addGravity": 0,
+						"keepUprightTorque": 0,
+						"counterTorqueFactor": 0.8999999761581421,
+						"massOverride": 1180
+					},
+					"axleCount": 2,
+					"engine": {
+						"isAutoTransmission": true,
+						"shiftUpRPM": 6200,
+						"maxSpeed": 1848.1240234375,
+						"boostMaxSpeed": 0,
+						"maxRevSpeed": 316.8212585449219,
+						"boostDelay": 0,
+						"gearCount": 5,
+						"axleRatio": 4.409999847412109,
+						"maxRPM": 6800,
+						"boostDuration": 0,
+						"torqueBoost": false,
+						"autobrakeSpeedGain": 1.100000023841858,
+						"throttleTime": 0,
+						"autobrakeSpeedFactor": 3,
+						"shiftDownRPM": 2300,
+						"boostForce": 0,
+						"gearRatio": [
+							3.200000047683716,
+							2.4000000953674316,
+							1.5,
+							1,
+							0.8399999737739563
+						],
+						"horsepower": 127
+					}
+				},
+				"mass": 1180
+			},
+			"name": "vehicle_initialized",
+			"pass": true
+		},
+		{
+			"data": [],
+			"name": "four_physical_wheels",
+			"pass": true
+		},
+		{
+			"data": {
+				"mins": "[-52 -88 -11.9134]",
+				"maxs": "[37.4022 88.6016 65]",
+				"volume": 300565.6875
+			},
+			"name": "collision_hull",
+			"pass": true
+		},
+		{
+			"data": {
+				"vehicle_driver_eyes": "[-13 -8 45]",
+				"wheel_fr": "[28.9 55.3149 11.9492]",
+				"wheel_rr": "[28.9 -47.785 11.9492]",
+				"vehicle_feet_passenger0": "[-13 -7 16]",
+				"wheel_fl": "[-28.9 55.3149 11.9492]",
+				"wheel_rl": "[-28.9 -47.785 11.9492]"
+			},
+			"name": "attachments",
+			"pass": true
+		},
+		{
+			"data": {
+				"vehicle_driver_eyes": "[-13 -8 45]",
+				"wheel_fr": "[28.9 55.3149 11.9492]",
+				"wheel_rr": "[28.9 -47.785 11.9492]",
+				"vehicle_feet_passenger0": "[-13 -7 16]",
+				"wheel_fl": "[-28.9 55.3149 11.9492]",
+				"wheel_rl": "[-28.9 -47.785 11.9492]"
+			},
+			"name": "vehicle_axis",
+			"pass": true
+		},
+		{
+			"data": [
+				5.496093273162842,
+				5.496093273162842,
+				5.496093273162842,
+				5.496093273162842
+			],
+			"name": "suspension_travel",
+			"pass": true
+		},
+		{
+			"data": {
+				"angles": "{0.0012 -90.0078 0.1503}",
+				"contacts": 4
+			},
+			"name": "settles_upright",
+			"pass": true
+		},
+		{
+			"data": {
+				"contacts": 4
+			},
+			"name": "wheels_grounded",
+			"pass": true
+		},
+		{
+			"data": {
+				"driver": true
+			},
+			"name": "driver_entry",
+			"pass": true
+		},
+		{
+			"data": {
+				"distance": 2217.10205078125,
+				"signedSpeed": 867.439453125,
+				"speed": 867.4395141601563
+			},
+			"name": "accelerates_forward",
+			"pass": true
+		},
+		{
+			"data": {
+				"yaw_change": 68.90347290039063
+			},
+			"name": "steers",
+			"pass": true
+		},
+		{
+			"data": {
+				"wheelYaw": -22.962417602539063,
+				"steeringPose": 0.7079257965087891
+			},
+			"name": "wheel_steering_animation",
+			"pass": true
+		},
+		{
+			"data": [],
+			"name": "headlight_toggle",
+			"pass": true
+		},
+		{
+			"data": [],
+			"name": "horn_asset",
+			"pass": true
+		},
+		{
+			"data": {
+				"after": 0.2575356066226959,
+				"before": 683.8046264648438
+			},
+			"name": "handbrake",
+			"pass": true
+		},
+		{
+			"data": {
+				"signedSpeed": -364.0794982910156
+			},
+			"name": "reverses",
+			"pass": true
+		},
+		{
+			"data": [],
+			"name": "driver_exit",
+			"pass": true
+		}
+	],
+	"passed": true,
+	"driver_view": {
+		"position": "[-12.9998 -8.0001 45.0002]",
+		"angles": "{-0 90 0}"
+	},
+	"steeringStart": -90.00747680664063,
+	"attachments": {
+		"vehicle_driver_eyes": "[-13 -8 45]",
+		"wheel_fr": "[28.9 55.3149 11.9492]",
+		"wheel_rr": "[28.9 -47.785 11.9492]",
+		"vehicle_feet_passenger0": "[-13 -7 16]",
+		"wheel_fl": "[-28.9 55.3149 11.9492]",
+		"wheel_rl": "[-28.9 -47.785 11.9492]"
+	},
+	"samples": [
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0012 -90.0078 0.1503}",
+			"tag": "settled",
+			"signedSpeed": 0,
+			"speed": 0,
+			"pos": "[2000.5244 2000.0079 -12796.2754]",
+			"forward": "[1 -0.0001 -0.0008]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0013 -90.0076 0.1602}",
+			"tag": "park",
+			"signedSpeed": -0.5780683159828186,
+			"speed": 0.5789564847946167,
+			"pos": "[2000.5184 2000.0077 -12796.2393]",
+			"forward": "[1 -0.0001 -0.0005]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.001 -90.0074 0.1642}",
+			"tag": "park",
+			"signedSpeed": -0.41040804982185364,
+			"speed": 0.41091522574424744,
+			"pos": "[2000.5132 2000.0078 -12796.2373]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0011 -90.0076 0.1698}",
+			"tag": "forward",
+			"signedSpeed": 0.4107210338115692,
+			"speed": 0.41086798906326294,
+			"pos": "[2000.5294 2000.0079 -12796.2373]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.001 -90.0074 0.3675}",
+			"tag": "forward",
+			"signedSpeed": 86.33625030517578,
+			"speed": 86.33629608154297,
+			"pos": "[2021.691 2000.0052 -12796.25]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0008 -90.0072 0.3665}",
+			"tag": "forward",
+			"signedSpeed": 176.86767578125,
+			"speed": 176.86767578125,
+			"pos": "[2087.5298 1999.9968 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0003 -90.0073 0.3667}",
+			"tag": "forward",
+			"signedSpeed": 269.57232666015625,
+			"speed": 269.5723571777344,
+			"pos": "[2202.0986 1999.9818 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 0]",
+			"angles": "{-0 -90.0077 0.3667}",
+			"tag": "forward",
+			"signedSpeed": 358.7186279296875,
+			"speed": 358.7186584472656,
+			"pos": "[2358.3083 1999.9617 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0005 -90.0077 0.3668}",
+			"tag": "forward",
+			"signedSpeed": 446.780517578125,
+			"speed": 446.7805480957031,
+			"pos": "[2558.3799 1999.9353 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 0]",
+			"angles": "{-0.0002 -90.0083 0.3668}",
+			"tag": "forward",
+			"signedSpeed": 536.1146240234375,
+			"speed": 536.1146850585938,
+			"pos": "[2809.7537 1999.9016 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0001 -90.0078 0.3663}",
+			"tag": "forward",
+			"signedSpeed": 621.2257080078125,
+			"speed": 621.2257690429688,
+			"pos": "[3096.9038 1999.8619 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0005 -90.0081 0.3666}",
+			"tag": "forward",
+			"signedSpeed": 704.550048828125,
+			"speed": 704.5501098632813,
+			"pos": "[3425.7358 1999.8184 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0006 -90.0076 0.3665}",
+			"tag": "forward",
+			"signedSpeed": 788.322998046875,
+			"speed": 788.3230590820313,
+			"pos": "[3807.1399 1999.7654 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0004 -90.0075 0.3667}",
+			"tag": "forward_end",
+			"signedSpeed": 867.439453125,
+			"speed": 867.4395141601563,
+			"pos": "[4217.6265 1999.7103 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.0001 -1 -0]",
+			"angles": "{0.0004 -90.0075 0.3667}",
+			"tag": "turn",
+			"signedSpeed": 867.439453125,
+			"speed": 867.4395141601563,
+			"pos": "[4217.6265 1999.7103 -12796.249]",
+			"forward": "[1 -0.0001 -0.0004]",
+			"throttle": 1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.1322 -0.991 0.0189]",
+			"angles": "{-1.0823 -97.5958 -0.0039}",
+			"tag": "turn",
+			"signedSpeed": 862.9660034179688,
+			"speed": 862.9764404296875,
+			"pos": "[4652.0181 1974.4417 -12796.1865]",
+			"forward": "[0.9912 -0.1322 -0.0004]",
+			"throttle": 0,
+			"steer": 1,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.4333 -0.9005 0.0372]",
+			"angles": "{-2.1337 -115.6993 -0.012}",
+			"tag": "turn",
+			"signedSpeed": 785.34375,
+			"speed": 785.5608520507813,
+			"pos": "[5050.374 1848.7997 -12796.1055]",
+			"forward": "[0.9011 -0.4337 -0.0004]",
+			"throttle": 0,
+			"steer": 1,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.7174 -0.6957 0.0374]",
+			"angles": "{-2.1412 -135.8808 0.0667}",
+			"tag": "turn",
+			"signedSpeed": 723.1129150390625,
+			"speed": 723.4120483398438,
+			"pos": "[5344.4736 1625.9823 -12796.1201]",
+			"forward": "[0.6961 -0.7179 -0.0004]",
+			"throttle": 0.055010855197906494,
+			"steer": 1,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.9278 -0.3713 0.0366]",
+			"angles": "{-2.099 -158.1861 0.0654}",
+			"tag": "turn",
+			"signedSpeed": 684.500244140625,
+			"speed": 684.8665161132813,
+			"pos": "[5522.6362 1329.9623 -12796.1211]",
+			"forward": "[0.3716 -0.9284 -0.0004]",
+			"throttle": 0.15276116132736206,
+			"steer": 1,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.9324 -0.3596 0.0359]",
+			"angles": "{-2.0576 -158.9109 0.0668}",
+			"tag": "turn_end",
+			"signedSpeed": 683.4340209960938,
+			"speed": 683.8046264648438,
+			"pos": "[5526.0166 1320.2844 -12796.1201]",
+			"forward": "[0.3598 -0.933 -0.0004]",
+			"throttle": 0.15541553497314453,
+			"steer": 1,
+			"contacts": 4
+		},
+		{
+			"right": "[-0.7627 0.6465 0.0174]",
+			"angles": "{-0.9957 139.7107 -0.0659}",
+			"tag": "brake",
+			"signedSpeed": 276.2904968261719,
+			"speed": 536.265869140625,
+			"pos": "[5622.1387 1032.3364 -12796.168]",
+			"forward": "[-0.6467 -0.7628 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.1707 0.9847 0.0349]",
+			"angles": "{-1.9991 80.1659 0.4294}",
+			"tag": "brake",
+			"signedSpeed": -126.5541000366211,
+			"speed": 238.72608947753906,
+			"pos": "[5687.1616 854.8994 -12796.1309]",
+			"forward": "[-0.9853 0.1708 -0.0001]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5421 0.8403 0.0066]",
+			"angles": "{-0.3762 57.1698 0.4211}",
+			"tag": "brake",
+			"signedSpeed": 6.820317268371582,
+			"speed": 9.481161117553711,
+			"pos": "[5706.1528 810.7574 -12796.1934]",
+			"forward": "[-0.8403 0.5422 -0.0019]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5425 0.84 -0.0006]",
+			"angles": "{0.0358 57.145 0.158}",
+			"tag": "brake",
+			"signedSpeed": 0.017116006463766098,
+			"speed": 0.2021830528974533,
+			"pos": "[5706.2368 810.8422 -12796.2246]",
+			"forward": "[-0.84 0.5425 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5425 0.84 -0.0005]",
+			"angles": "{0.0287 57.145 0.1584}",
+			"tag": "brake_end",
+			"signedSpeed": -0.007877829484641552,
+			"speed": 0.2575356066226959,
+			"pos": "[5706.2358 810.8403 -12796.2246]",
+			"forward": "[-0.84 0.5425 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5419 0.8405 -0.0001]",
+			"angles": "{0.0062 57.1896 -0.034}",
+			"tag": "reverse",
+			"signedSpeed": -85.25030517578125,
+			"speed": 85.25070190429688,
+			"pos": "[5723.4707 799.7589 -12796.2305]",
+			"forward": "[-0.8405 0.5419 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5416 0.8407 0.0002]",
+			"angles": "{-0.0118 57.2093 -0.0338}",
+			"tag": "reverse",
+			"signedSpeed": -175.7921600341797,
+			"speed": 175.79241943359375,
+			"pos": "[5778.3491 764.36 -12796.2256]",
+			"forward": "[-0.8407 0.5416 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5415 0.8407 0.0002]",
+			"angles": "{-0.0105 57.2156 -0.0341}",
+			"tag": "reverse",
+			"signedSpeed": -268.5208740234375,
+			"speed": 268.5209045410156,
+			"pos": "[5874.2017 702.6021 -12796.2256]",
+			"forward": "[-0.8407 0.5415 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5414 0.8408 0.0001]",
+			"angles": "{-0.0037 57.2224 0.1719}",
+			"tag": "reverse",
+			"signedSpeed": -320.6246643066406,
+			"speed": 320.6251525878906,
+			"pos": "[6001.3281 620.7167 -12796.2236]",
+			"forward": "[-0.8408 0.5414 -0.0006]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5414 0.8408 -0]",
+			"angles": "{0.0005 57.2219 0.1463}",
+			"tag": "reverse",
+			"signedSpeed": -327.9397277832031,
+			"speed": 327.9398193359375,
+			"pos": "[6136.3281 533.7556 -12796.2373]",
+			"forward": "[-0.8408 0.5414 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5414 0.8407 -0]",
+			"angles": "{0.0026 57.2191 0.1462}",
+			"tag": "reverse",
+			"signedSpeed": -335.38250732421875,
+			"speed": 335.382568359375,
+			"pos": "[6278.5747 442.121 -12796.2373]",
+			"forward": "[-0.8407 0.5414 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5415 0.8407 -0]",
+			"angles": "{0.0026 57.2152 0.1463}",
+			"tag": "reverse",
+			"signedSpeed": -342.525146484375,
+			"speed": 342.5251770019531,
+			"pos": "[6419.6729 351.2275 -12796.2373]",
+			"forward": "[-0.8407 0.5415 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5416 0.8407 -0.0001]",
+			"angles": "{0.0033 57.2108 0.1462}",
+			"tag": "reverse",
+			"signedSpeed": -349.5862121582031,
+			"speed": 349.58624267578125,
+			"pos": "[6563.7236 258.4302 -12796.2373]",
+			"forward": "[-0.8407 0.5415 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5416 0.8406 -0]",
+			"angles": "{0.0027 57.2085 0.1463}",
+			"tag": "reverse",
+			"signedSpeed": -356.7755432128906,
+			"speed": 356.77557373046875,
+			"pos": "[6715.1924 160.8508 -12796.2373]",
+			"forward": "[-0.8406 0.5416 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5416 0.8406 -0]",
+			"angles": "{0.001 57.2065 0.1463}",
+			"tag": "reverse",
+			"signedSpeed": -363.6641845703125,
+			"speed": 363.6642150878906,
+			"pos": "[6865.1367 64.2537 -12796.2373]",
+			"forward": "[-0.8406 0.5416 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5416 0.8406 -0]",
+			"angles": "{0.0017 57.2078 0.1462}",
+			"tag": "reverse_end",
+			"signedSpeed": -364.0794982910156,
+			"speed": 364.07952880859375,
+			"pos": "[6874.3159 58.34 -12796.2373]",
+			"forward": "[-0.8406 0.5416 -0.0004]",
+			"throttle": -1,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5413 0.8408 0]",
+			"angles": "{-0.0012 57.2291 0.8715}",
+			"tag": "brake",
+			"signedSpeed": -153.8944854736328,
+			"speed": 153.8946990966797,
+			"pos": "[6982.6338 -11.476 -12796.2334]",
+			"forward": "[-0.8408 0.5413 -0.0006]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5413 0.8409 -0]",
+			"angles": "{0 57.2308 0.0389}",
+			"tag": "brake",
+			"signedSpeed": -1.4724255800247192,
+			"speed": 2.0636677742004395,
+			"pos": "[6997.8994 -21.3168 -12796.1084]",
+			"forward": "[-0.8409 0.5413 0.0005]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5413 0.8409 0]",
+			"angles": "{-0.0004 57.2306 0.1713}",
+			"tag": "brake",
+			"signedSpeed": 0,
+			"speed": 0,
+			"pos": "[6997.9155 -21.3268 -12796.2539]",
+			"forward": "[-0.8409 0.5413 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		},
+		{
+			"right": "[0.5413 0.8409 0]",
+			"angles": "{-0.0004 57.2306 0.1713}",
+			"tag": "finished",
+			"signedSpeed": 0,
+			"speed": 0,
+			"pos": "[6997.9155 -21.3268 -12796.2539]",
+			"forward": "[-0.8409 0.5413 -0.0004]",
+			"throttle": 0,
+			"steer": 0,
+			"contacts": 4
+		}
+	],
+	"status": "complete"
+}

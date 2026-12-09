@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p13_grille_satin_perimeter"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "15.30"
+    "$phongboost" "0.261"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

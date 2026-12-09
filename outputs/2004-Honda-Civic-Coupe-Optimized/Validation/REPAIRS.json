@@ -1,0 +1,345 @@
+{
+  "mesh_repair": [
+    {
+      "object": "LOD0 - Exterior details",
+      "removed_faces": 948,
+      "reversed_faces": 0,
+      "replacement_parts": 2,
+      "vertices_before": 21435,
+      "vertices_after": 21373,
+      "triangles_after": 29139
+    },
+    {
+      "object": "LOD0 - Interior",
+      "removed_faces": 16,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 1585,
+      "vertices_after": 1585,
+      "triangles_after": 2706
+    },
+    {
+      "object": "LOD0 - Lamp lenses - no shadow",
+      "removed_faces": 1396,
+      "reversed_faces": 0,
+      "replacement_parts": 2,
+      "vertices_before": 1800,
+      "vertices_after": 2117,
+      "triangles_after": 3650
+    },
+    {
+      "object": "LOD0 - Wheel FL.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 4140,
+      "vertices_after": 3465,
+      "triangles_after": 6036
+    },
+    {
+      "object": "LOD0 - Wheel FR.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 4120,
+      "vertices_after": 3436,
+      "triangles_after": 5996
+    },
+    {
+      "object": "LOD0 - Wheel RL.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 4132,
+      "vertices_after": 3460,
+      "triangles_after": 6020
+    },
+    {
+      "object": "LOD0 - Wheel RR.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 4118,
+      "vertices_after": 3455,
+      "triangles_after": 5992
+    },
+    {
+      "object": "LOD0 - Windows",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2841,
+      "vertices_after": 2744,
+      "triangles_after": 3578
+    },
+    {
+      "object": "LOD1 - Exterior details",
+      "removed_faces": 396,
+      "reversed_faces": 0,
+      "replacement_parts": 2,
+      "vertices_before": 11777,
+      "vertices_after": 10658,
+      "triangles_after": 13442
+    },
+    {
+      "object": "LOD1 - Interior",
+      "removed_faces": 16,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 815,
+      "vertices_after": 815,
+      "triangles_after": 1208
+    },
+    {
+      "object": "LOD1 - Lamp lenses",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 1631,
+      "vertices_after": 1622,
+      "triangles_after": 2267
+    },
+    {
+      "object": "LOD1 - Lamp lenses - no shadow",
+      "removed_faces": 612,
+      "reversed_faces": 0,
+      "replacement_parts": 2,
+      "vertices_before": 882,
+      "vertices_after": 1591,
+      "triangles_after": 2696
+    },
+    {
+      "object": "LOD1 - Underbody",
+      "removed_faces": 0,
+      "reversed_faces": 24,
+      "replacement_parts": 0,
+      "vertices_before": 1989,
+      "vertices_after": 1989,
+      "triangles_after": 3164
+    },
+    {
+      "object": "LOD1 - Wheel FL.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2487,
+      "vertices_after": 1446,
+      "triangles_after": 2730
+    },
+    {
+      "object": "LOD1 - Wheel FR.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2514,
+      "vertices_after": 1473,
+      "triangles_after": 2784
+    },
+    {
+      "object": "LOD1 - Wheel RL.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2494,
+      "vertices_after": 1447,
+      "triangles_after": 2744
+    },
+    {
+      "object": "LOD1 - Wheel RR.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2470,
+      "vertices_after": 1429,
+      "triangles_after": 2696
+    },
+    {
+      "object": "LOD1 - Windows",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2841,
+      "vertices_after": 2744,
+      "triangles_after": 3578
+    },
+    {
+      "object": "LOD2 - Exterior details",
+      "removed_faces": 160,
+      "reversed_faces": 0,
+      "replacement_parts": 2,
+      "vertices_before": 7003,
+      "vertices_after": 4778,
+      "triangles_after": 6431
+    },
+    {
+      "object": "LOD2 - Lamp lenses",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 431,
+      "vertices_after": 420,
+      "triangles_after": 623
+    },
+    {
+      "object": "LOD2 - Lamp lenses - no shadow",
+      "removed_faces": 438,
+      "reversed_faces": 0,
+      "replacement_parts": 2,
+      "vertices_before": 469,
+      "vertices_after": 1249,
+      "triangles_after": 2254
+    },
+    {
+      "object": "LOD2 - Underbody",
+      "removed_faces": 0,
+      "reversed_faces": 32,
+      "replacement_parts": 0,
+      "vertices_before": 440,
+      "vertices_after": 440,
+      "triangles_after": 714
+    },
+    {
+      "object": "LOD2 - Wheel FL.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 1868,
+      "vertices_after": 815,
+      "triangles_after": 1492
+    },
+    {
+      "object": "LOD2 - Wheel FR.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 1901,
+      "vertices_after": 860,
+      "triangles_after": 1558
+    },
+    {
+      "object": "LOD2 - Wheel RL.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 1879,
+      "vertices_after": 832,
+      "triangles_after": 1514
+    },
+    {
+      "object": "LOD2 - Wheel RR.001",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 1853,
+      "vertices_after": 803,
+      "triangles_after": 1462
+    },
+    {
+      "object": "LOD2 - Windows",
+      "removed_faces": 0,
+      "reversed_faces": 0,
+      "replacement_parts": 0,
+      "vertices_before": 2841,
+      "vertices_after": 2744,
+      "triangles_after": 3578
+    }
+  ],
+  "clean_pillar_and_tail_lamp_parts": [
+    {
+      "part": "Satin black B pillar -1",
+      "base_nonmanifold_edges": 0,
+      "repaired_nonmanifold_edges": 0,
+      "boundary_edges": 0,
+      "triangles": 488,
+      "sheet_repairs": {
+        "removed_fragment_faces": 1,
+        "split_point_contacts": 1
+      }
+    },
+    {
+      "part": "Satin black B pillar 1",
+      "base_nonmanifold_edges": 0,
+      "repaired_nonmanifold_edges": 0,
+      "boundary_edges": 0,
+      "triangles": 488,
+      "sheet_repairs": {
+        "removed_fragment_faces": 1,
+        "split_point_contacts": 1
+      }
+    },
+    {
+      "part": "Tail lamp red outer cover -1",
+      "base_nonmanifold_edges": 0,
+      "repaired_nonmanifold_edges": 0,
+      "boundary_edges": 0,
+      "triangles": 984,
+      "sheet_repairs": {
+        "removed_fragment_faces": 2,
+        "split_point_contacts": 7
+      }
+    },
+    {
+      "part": "Tail lamp red outer cover 1",
+      "base_nonmanifold_edges": 0,
+      "repaired_nonmanifold_edges": 0,
+      "boundary_edges": 0,
+      "triangles": 968,
+      "sheet_repairs": {
+        "removed_fragment_faces": 2,
+        "split_point_contacts": 5
+      }
+    }
+  ],
+  "protected_LOD_apertures": [
+    {
+      "level": 1,
+      "body_triangles": 10999,
+      "protected_aperture_vertices": 3603
+    },
+    {
+      "level": 2,
+      "body_triangles": 5499,
+      "protected_aperture_vertices": 3603
+    }
+  ],
+  "final_lamp_clearance": [
+    {
+      "forward_adjustment_m": 0,
+      "intersections": 0
+    }
+  ],
+  "analytic_mirror_normals": [
+    {
+      "level": 0,
+      "mirror_faces_with_analytic_normals": 500
+    },
+    {
+      "level": 1,
+      "mirror_faces_with_analytic_normals": 220
+    },
+    {
+      "level": 2,
+      "mirror_faces_with_analytic_normals": 89
+    }
+  ],
+  "unused_tangent_cleanup": [
+    {
+      "level": 0,
+      "unused_tangent_attributes_removed": 10,
+      "bytes_before": 6171320,
+      "bytes_after": 4904504
+    },
+    {
+      "level": 1,
+      "unused_tangent_attributes_removed": 11,
+      "bytes_before": 2827252,
+      "bytes_after": 1993964
+    },
+    {
+      "level": 2,
+      "unused_tangent_attributes_removed": 11,
+      "bytes_before": 1603992,
+      "bytes_after": 1133260
+    }
+  ]
+}

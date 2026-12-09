@@ -1,0 +1,1088 @@
+{
+  "time": "2026-09-22T20:14:44.100061",
+  "filepath": "outputs\\2004-Honda-Civic-Coupe-Optimized\\2004_Honda_Civic_Coupe_Optimized.blend",
+  "levels": [
+    {
+      "level": 0,
+      "objects": [
+        {
+          "object": "LOD0 - Body",
+          "triangles": 25999,
+          "vertices": 14765,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 3603,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0,
+            "BodyNormalUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Exterior details",
+          "triangles": 29159,
+          "vertices": 21435,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 32,
+          "zero_area_triangles": 96,
+          "zero_area_faces": 48,
+          "loose_vertices": 116,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 10,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 11419,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Interior",
+          "triangles": 2722,
+          "vertices": 1585,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 16,
+          "zero_area_faces": 16,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 194,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Lamp lenses",
+          "triangles": 4266,
+          "vertices": 2724,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 1118,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Lamp lenses - no shadow",
+          "triangles": 3094,
+          "vertices": 1800,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 20,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 26,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 556,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Underbody",
+          "triangles": 6532,
+          "vertices": 3719,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 406,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Wheel FL.001",
+          "triangles": 6036,
+          "vertices": 4140,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 675,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 726,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Wheel FR.001",
+          "triangles": 5996,
+          "vertices": 4120,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 684,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 698,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Wheel RL.001",
+          "triangles": 6020,
+          "vertices": 4132,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 672,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 716,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Wheel RR.001",
+          "triangles": 5992,
+          "vertices": 4118,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 663,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 756,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD0 - Windows",
+          "triangles": 3578,
+          "vertices": 2841,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 97,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 1630,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        }
+      ],
+      "body_contact_candidates": [],
+      "body_nonadjacent_overlap_candidates": 0
+    },
+    {
+      "level": 1,
+      "objects": [
+        {
+          "object": "LOD1 - Body",
+          "triangles": 10999,
+          "vertices": 6302,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 1677,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Exterior details",
+          "triangles": 12862,
+          "vertices": 11777,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1425,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 10,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 6464,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Interior",
+          "triangles": 1224,
+          "vertices": 815,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 16,
+          "zero_area_faces": 16,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 152,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Lamp lenses",
+          "triangles": 2267,
+          "vertices": 1631,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 9,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 909,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Lamp lenses - no shadow",
+          "triangles": 1356,
+          "vertices": 882,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 20,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 26,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 458,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Underbody",
+          "triangles": 3164,
+          "vertices": 1989,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 314,
+          "inward_closed_components": 1,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Wheel FL.001",
+          "triangles": 2730,
+          "vertices": 2487,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1041,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 122,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Wheel FR.001",
+          "triangles": 2784,
+          "vertices": 2514,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1041,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 126,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Wheel RL.001",
+          "triangles": 2744,
+          "vertices": 2494,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1047,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 114,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Wheel RR.001",
+          "triangles": 2696,
+          "vertices": 2470,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1041,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 126,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD1 - Windows",
+          "triangles": 3578,
+          "vertices": 2841,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 97,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 1630,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        }
+      ],
+      "body_contact_candidates": [
+        {
+          "objects": [
+            "LOD1 - Body",
+            "LOD1 - Lamp lenses - no shadow"
+          ],
+          "overlapping_triangle_pairs": 1,
+          "sample_body_points": [
+            [
+              -2.1637871265411377,
+              -0.45840200781822205,
+              0.5953664183616638
+            ]
+          ],
+          "triangle_pairs": [
+            [
+              8335,
+              258
+            ]
+          ]
+        }
+      ],
+      "body_nonadjacent_overlap_candidates": 0
+    },
+    {
+      "level": 2,
+      "objects": [
+        {
+          "object": "LOD2 - Body",
+          "triangles": 4999,
+          "vertices": 2971,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 1015,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Exterior details",
+          "triangles": 5615,
+          "vertices": 7003,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 2649,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 10,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 2877,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Interior",
+          "triangles": 194,
+          "vertices": 162,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 84,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Lamp lenses",
+          "triangles": 623,
+          "vertices": 431,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 11,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 145,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Lamp lenses - no shadow",
+          "triangles": 740,
+          "vertices": 469,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 36,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 26,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 232,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Underbody",
+          "triangles": 714,
+          "vertices": 440,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 106,
+          "inward_closed_components": 2,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Wheel FL.001",
+          "triangles": 1492,
+          "vertices": 1868,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1053,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 102,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Wheel FR.001",
+          "triangles": 1558,
+          "vertices": 1901,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1041,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 126,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Wheel RL.001",
+          "triangles": 1514,
+          "vertices": 1879,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1047,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 114,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Wheel RR.001",
+          "triangles": 1462,
+          "vertices": 1853,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 1050,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 108,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        },
+        {
+          "object": "LOD2 - Windows",
+          "triangles": 3578,
+          "vertices": 2841,
+          "nonfinite_coordinates": 0,
+          "invalid_normals": 0,
+          "zero_area_triangles": 0,
+          "zero_area_faces": 0,
+          "loose_vertices": 97,
+          "loose_edges": 0,
+          "duplicate_faces": 0,
+          "nonmanifold_edges_gt2_faces": 0,
+          "inconsistent_winding_edges": 0,
+          "boundary_edges": 1630,
+          "inward_closed_components": 0,
+          "mesh_validate_would_change": false,
+          "invalid_uv_values": {
+            "MaterialPaletteUV": 0
+          },
+          "palette_tile_crossings": 0,
+          "missing_material_slots": 0,
+          "negative_transform": false
+        }
+      ],
+      "body_contact_candidates": [
+        {
+          "objects": [
+            "LOD2 - Body",
+            "LOD2 - Lamp lenses - no shadow"
+          ],
+          "overlapping_triangle_pairs": 46,
+          "sample_body_points": [
+            [
+              -2.0241239070892334,
+              0.7051987648010254,
+              0.6320180892944336
+            ],
+            [
+              -2.044978380203247,
+              0.6937162280082703,
+              0.6305955052375793
+            ],
+            [
+              -2.044978380203247,
+              0.6937162280082703,
+              0.6305955052375793
+            ],
+            [
+              -2.044978380203247,
+              0.6937162280082703,
+              0.6305955052375793
+            ],
+            [
+              -2.0635125637054443,
+              0.6729806065559387,
+              0.6285300850868225
+            ],
+            [
+              -2.0635125637054443,
+              0.6729806065559387,
+              0.6285300850868225
+            ],
+            [
+              -2.17132830619812,
+              0.4293020963668823,
+              0.5992935299873352
+            ],
+            [
+              -2.1737756729125977,
+              -0.4207269251346588,
+              0.5974316596984863
+            ],
+            [
+              -2.0240402221679688,
+              -0.7052621841430664,
+              0.632347047328949
+            ],
+            [
+              -2.063310384750366,
+              -0.6732093691825867,
+              0.628873884677887
+            ],
+            [
+              -2.063310384750366,
+              -0.6732093691825867,
+              0.628873884677887
+            ],
+            [
+              -2.044916868209839,
+              -0.693760871887207,
+              0.6309223771095276
+            ]
+          ],
+          "triangle_pairs": [
+            [
+              4842,
+              282
+            ],
+            [
+              4841,
+              282
+            ],
+            [
+              4841,
+              286
+            ],
+            [
+              4841,
+              267
+            ],
+            [
+              4499,
+              286
+            ],
+            [
+              4499,
+              267
+            ],
+            [
+              3711,
+              227
+            ],
+            [
+              3564,
+              100
+            ],
+            [
+              4938,
+              176
+            ],
+            [
+              3036,
+              159
+            ],
+            [
+              3036,
+              140
+            ],
+            [
+              4766,
+              176
+            ],
+            [
+              4766,
+              159
+            ],
+            [
+              4766,
+              140
+            ],
+            [
+              4236,
+              633
+            ],
+            [
+              4236,
+              687
+            ],
+            [
+              4236,
+              574
+            ],
+            [
+              1385,
+              633
+            ],
+            [
+              1385,
+              687
+            ],
+            [
+              403,
+              302
+            ],
+            [
+              403,
+              303
+            ],
+            [
+              403,
+              362
+            ],
+            [
+              1388,
+              359
+            ],
+            [
+              1388,
+              362
+            ],
+            [
+              4228,
+              532
+            ],
+            [
+              4228,
+              359
+            ],
+            [
+              4228,
+              362
+            ],
+            [
+              1428,
+              359
+            ],
+            [
+              1428,
+              362
+            ],
+            [
+              1162,
+              633
+            ],
+            [
+              1162,
+              687
+            ],
+            [
+              1162,
+              574
+            ],
+            [
+              1162,
+              573
+            ],
+            [
+              4201,
+              533
+            ],
+            [
+              4201,
+              535
+            ],
+            [
+              937,
+              535
+            ],
+            [
+              919,
+              535
+            ],
+            [
+              1452,
+              533
+            ],
+            [
+              1452,
+              535
+            ],
+            [
+              936,
+              535
+            ],
+            [
+              4253,
+              533
+            ],
+            [
+              4253,
+              535
+            ],
+            [
+              467,
+              532
+            ],
+            [
+              467,
+              302
+            ],
+            [
+              467,
+              359
+            ],
+            [
+              467,
+              362
+            ]
+          ]
+        }
+      ],
+      "body_nonadjacent_overlap_candidates": 0
+    }
+  ],
+  "cameras": [
+    "Camera - Body C pillar",
+    "Camera - Body C pillar opposite",
+    "Camera - Body cowl",
+    "Camera - Driver mirror angle",
+    "Camera - Front elevation",
+    "Camera - Front three quarter",
+    "Camera - Grille detail",
+    "Camera - Headlight detail",
+    "Camera - Headlight front",
+    "Camera - Mirror detail",
+    "Camera - Mirror front",
+    "Camera - Mirror plan",
+    "Camera - Passenger mirror angle",
+    "Camera - Passenger side inspection",
+    "Camera - Rear detail",
+    "Camera - Rear elevation",
+    "Camera - Rear three quarter",
+    "Camera - Roof inspection",
+    "Camera - Side elevation",
+    "Camera - Underbody",
+    "Camera - Underside plan",
+    "Camera - Window joint"
+  ]
+}

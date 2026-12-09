@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p24_mirror_bezel"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "20.22"
+    "$phongboost" "0.278"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

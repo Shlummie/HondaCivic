@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p37_tail_reflector_red"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "32.72"
+    "$phongboost" "0.338"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

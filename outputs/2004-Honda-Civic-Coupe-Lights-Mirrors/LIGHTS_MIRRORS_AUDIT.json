@@ -1,0 +1,146 @@
+{
+  "checked_pairs": 46,
+  "intersections": [],
+  "empty_meshes": [],
+  "non_finite_meshes": [],
+  "exact_duplicate_geometry_and_transform": [],
+  "scope": "New headlamp lenses versus skin, bezel, reflectors, corner optics; reflector bowls versus backing and body; mirror glass versus cap, bezel, pedestal, sail, roof and door glazing; mirror caps versus roof and door glazing. Mechanical seams and support contacts are intentional.",
+  "source_meshes": {
+    "OEM headlamp smooth clear lens -1": {
+      "vertices": 6393,
+      "triangles": 12396
+    },
+    "Formed body shell": {
+      "vertices": 11147,
+      "triangles": 21393
+    },
+    "Headlamp aperture correction skin -1": {
+      "vertices": 628,
+      "triangles": 1256
+    },
+    "OEM headlamp stamped silver bezel -1": {
+      "vertices": 1236,
+      "triangles": 2045
+    },
+    "OEM headlamp low beam faceted reflector -1": {
+      "vertices": 1177,
+      "triangles": 2256
+    },
+    "OEM headlamp high beam faceted reflector -1": {
+      "vertices": 877,
+      "triangles": 1680
+    },
+    "OEM headlamp amber prismatic cover -1": {
+      "vertices": 988,
+      "triangles": 1652
+    },
+    "OEM headlamp amber turn bulb -1": {
+      "vertices": 762,
+      "triangles": 1520
+    },
+    "OEM headlamp rear casing -1": {
+      "vertices": 2066,
+      "triangles": 2688
+    },
+    "OEM headlamp low beam rear bulb carrier -1": {
+      "vertices": 596,
+      "triangles": 1030
+    },
+    "OEM headlamp high beam rear bulb carrier -1": {
+      "vertices": 278,
+      "triangles": 434
+    },
+    "OEM mirror reflective glass -1": {
+      "vertices": 1346,
+      "triangles": 2328
+    },
+    "OEM mirror painted cap -1": {
+      "vertices": 764,
+      "triangles": 1434
+    },
+    "OEM mirror rolled rear bezel -1": {
+      "vertices": 630,
+      "triangles": 1080
+    },
+    "OEM mirror folding pedestal -1": {
+      "vertices": 320,
+      "triangles": 636
+    },
+    "Mirror sail panel -1": {
+      "vertices": 25,
+      "triangles": 45
+    },
+    "Continuous roof and A B C pillar shell": {
+      "vertices": 10670,
+      "triangles": 21360
+    },
+    "Door side glass -1": {
+      "vertices": 5429,
+      "triangles": 9560
+    },
+    "OEM headlamp smooth clear lens 1": {
+      "vertices": 6393,
+      "triangles": 12396
+    },
+    "Headlamp aperture correction skin 1": {
+      "vertices": 626,
+      "triangles": 1252
+    },
+    "OEM headlamp stamped silver bezel 1": {
+      "vertices": 1236,
+      "triangles": 2045
+    },
+    "OEM headlamp low beam faceted reflector 1": {
+      "vertices": 1177,
+      "triangles": 2256
+    },
+    "OEM headlamp high beam faceted reflector 1": {
+      "vertices": 877,
+      "triangles": 1680
+    },
+    "OEM headlamp amber prismatic cover 1": {
+      "vertices": 988,
+      "triangles": 1652
+    },
+    "OEM headlamp amber turn bulb 1": {
+      "vertices": 762,
+      "triangles": 1520
+    },
+    "OEM headlamp rear casing 1": {
+      "vertices": 2066,
+      "triangles": 2688
+    },
+    "OEM headlamp low beam rear bulb carrier 1": {
+      "vertices": 596,
+      "triangles": 1030
+    },
+    "OEM headlamp high beam rear bulb carrier 1": {
+      "vertices": 278,
+      "triangles": 434
+    },
+    "OEM mirror reflective glass 1": {
+      "vertices": 1346,
+      "triangles": 2328
+    },
+    "OEM mirror painted cap 1": {
+      "vertices": 764,
+      "triangles": 1434
+    },
+    "OEM mirror rolled rear bezel 1": {
+      "vertices": 630,
+      "triangles": 1080
+    },
+    "OEM mirror folding pedestal 1": {
+      "vertices": 320,
+      "triangles": 636
+    },
+    "Mirror sail panel 1": {
+      "vertices": 25,
+      "triangles": 45
+    },
+    "Door side glass 1": {
+      "vertices": 5429,
+      "triangles": 9560
+    }
+  }
+}

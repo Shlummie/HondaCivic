@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p01_alloy_recess_002"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "21.78"
+    "$phongboost" "0.679"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.247 0.247 0.247]"
+    "$envmapfresnel" "1"
+}

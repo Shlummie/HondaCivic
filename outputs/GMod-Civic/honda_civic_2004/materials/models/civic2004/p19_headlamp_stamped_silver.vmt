@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p19_headlamp_stamped_silver"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "59.73"
+    "$phongboost" "0.756"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.281 0.281 0.281]"
+    "$envmapfresnel" "1"
+}

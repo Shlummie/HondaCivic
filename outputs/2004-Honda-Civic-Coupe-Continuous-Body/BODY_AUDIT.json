@@ -1,0 +1,45 @@
+{
+  "body_object": "Continuous exterior body shell",
+  "topology": {
+    "connected_components": [
+      {
+        "vertices": 72473,
+        "faces": 119113
+      }
+    ],
+    "boundary_edges_total": 3642,
+    "nonmanifold_edges_excluding_openings": 0,
+    "unexpected_upper_body_boundary_edges": 0,
+    "unwelded_lower_stitch_edges": 0,
+    "unexpected_boundary_samples": [],
+    "nonmanifold_samples": [],
+    "nonmanifold_ranges": {
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ]
+    },
+    "unwelded_rear_transition_edges": 0,
+    "rear_transition_boundary_samples": []
+  },
+  "body_clearance_pairs": 16,
+  "body_intersections": [],
+  "c_pillar_surface_rays": 756,
+  "multiple_body_layers_above_825mm": [],
+  "multiple_layer_count": 0,
+  "maximum_c_pillar_side_to_side_difference_m": 0.0010998249053955078,
+  "empty_meshes": [],
+  "non_finite_meshes": [],
+  "scope": "Connected exterior sheet, shared upper-body and rear-quarter borders, designed window and lamp openings, glazing/light/mirror clearances, and sampled former overlap regions. Internal lower-body boundaries remain open.",
+  "rear_transition_side_rays": 1550,
+  "rear_transition_multiple_layer_count": 0,
+  "rear_transition_multiple_layer_samples": []
+}

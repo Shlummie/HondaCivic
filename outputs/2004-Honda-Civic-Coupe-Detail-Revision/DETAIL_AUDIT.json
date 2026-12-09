@@ -1,0 +1,23 @@
+{
+  "revision": 4,
+  "configuration": "Red body, solid roof",
+  "sunroof_objects": [],
+  "roof_coverage": {
+    "samples": 775,
+    "missing_surface_samples": [],
+    "minimum_roof_z_m": 1.3686208724975586,
+    "maximum_roof_z_m": 1.4002556800842285
+  },
+  "targeted_clearance_check": {
+    "checked_pairs": 78,
+    "intersections": [],
+    "scope": "Glass versus aperture skin, rear lenses versus body and each other, exhaust versus floor/structure/tank/shields, front halfshafts versus sump. Mounted parts intentionally meet their fasteners and support brackets."
+  },
+  "geometry_sanity": {
+    "evaluated_components": 577,
+    "exact_duplicate_geometry_and_transform": [],
+    "empty_components": [],
+    "non_finite_components": []
+  },
+  "scope": "Targeted exterior/cabin clearance checks. Attached gaskets, frit, trim and fasteners are intentionally seated against their mounting parts."
+}

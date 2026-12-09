@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/civic2004/p12_grille_molded_graphite"
+    "$model" "1"
+    "$phong" "1"
+    "$phongexponent" "7.88"
+    "$phongboost" "0.250"
+    "$phongfresnelranges" "[0.1 0.45 1]"
+}

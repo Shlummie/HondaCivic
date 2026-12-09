@@ -1,0 +1,20 @@
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+
+# Large or generated model files
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.zip
+*.gma
+
+# Build and test output
+*.log
+work/*.json
+work/*.png
+work/gmod/game/
+work/gmod/export-report.json
+work/gmod/model-inspection.json

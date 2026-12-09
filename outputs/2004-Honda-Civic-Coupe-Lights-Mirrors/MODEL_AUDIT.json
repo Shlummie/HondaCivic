@@ -1,0 +1,85 @@
+{
+  "model": "2004 Honda Civic coupe; red paint, solid roof, headlight and mirror revision 5",
+  "blender_version": "5.2.2 LTS",
+  "units": "meters; Blender front = -X, up = Z; GLB converted to Y up",
+  "factory_targets_m": {
+    "body_length": 4.45516,
+    "body_width_without_mirrors": 1.69418,
+    "height": 1.39954,
+    "wheelbase": 2.61874,
+    "track": 1.4681199999999999
+  },
+  "measured_m": {
+    "body_length": 4.455160140991211,
+    "body_width_without_mirrors": 1.6941800117492676,
+    "roof_crown_height_above_Z0": 1.400256633758545,
+    "wheelbase": 2.61873996257782,
+    "track": 1.4681199789047241,
+    "total_bounds_with_mirrors_and_trim": {
+      "min": [
+        -2.2504602205507127,
+        -0.9918522834777832,
+        0.0008999998681247234
+      ],
+      "max": [
+        2.2275800704956055,
+        0.9918522834777832,
+        1.400256633758545
+      ],
+      "size": [
+        4.478040291046318,
+        1.9837045669555664,
+        1.3993566338904202
+      ]
+    }
+  },
+  "wheel_centres_m": {
+    "FL": [
+      -1.4049999713897705,
+      -0.7340599894523621,
+      0.3034999966621399
+    ],
+    "FR": [
+      -1.4049999713897705,
+      0.7340599894523621,
+      0.3034999966621399
+    ],
+    "RL": [
+      1.2137399911880493,
+      -0.7340599894523621,
+      0.3034999966621399
+    ],
+    "RR": [
+      1.2137399911880493,
+      0.7340599894523621,
+      0.3034999966621399
+    ]
+  },
+  "geometry": {
+    "vehicle_objects": 628,
+    "mesh_objects": 623,
+    "evaluated_vertices": 757077,
+    "evaluated_triangles": 1434003,
+    "non_finite_objects": []
+  },
+  "missing_external_images": [],
+  "export": {
+    "filename": "2004_Honda_Civic_Coupe_Lights_Mirrors.glb",
+    "bytes": 31520952,
+    "studio_excluded": true,
+    "curves_and_text_baked_to_mesh": true,
+    "source_editability_preserved": true,
+    "round_trip_import": {
+      "status": "passed",
+      "objects": 628,
+      "meshes": 623,
+      "maximum_bound_error_m": 1.663011950370219e-10,
+      "non_finite_coordinates": false
+    }
+  },
+  "limitations": [
+    "Exterior reconstructed from photos; panel curvature and component geometry are approximate, not factory CAD or scan data.",
+    "Mechanical underbody is a visual reconstruction, not factory engineering CAD. Cabin remains simplified. No opening-panel rig, collision setup, UV unwrap or game-ready topology.",
+    "Trim and mirrors extend beyond nominal body dimensions. Neutral display plates are decorative."
+  ]
+}

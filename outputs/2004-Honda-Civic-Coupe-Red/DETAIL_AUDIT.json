@@ -1,0 +1,22 @@
+{
+  "revision": 3,
+  "configuration": "Red body, solid roof",
+  "sunroof_objects": [],
+  "roof_coverage": {
+    "samples": 775,
+    "missing_surface_samples": [],
+    "minimum_roof_z_m": 1.3686208724975586,
+    "maximum_roof_z_m": 1.4002556800842285
+  },
+  "targeted_clearance_check": {
+    "tested_pairs": 622,
+    "intersections": []
+  },
+  "geometry_sanity": {
+    "evaluated_components": 359,
+    "exact_duplicate_geometry_and_transform": [],
+    "empty_components": [],
+    "non_finite_components": []
+  },
+  "scope": "Targeted exterior/cabin clearance checks. Attached gaskets, frit, trim and fasteners are intentionally seated against their mounting parts."
+}
